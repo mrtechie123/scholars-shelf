@@ -1,0 +1,9 @@
+[
+  { "title": "The God of Small Things", "author": "Arundhati Roy", "category": "Novels", "condition": "Good", "price": 120, "sold": false, "image": "" },
+  { "title": "Wings of Fire", "author": "A. P. J. Abdul Kalam", "category": "Novels", "condition": "Like new", "price": 99, "sold": false, "image": "" },
+  { "title": "Business Statistics", "author": "S. P. Gupta", "category": "BCom", "condition": "Good", "price": 130, "sold": false, "image": "" },
+  { "title": "Financial Accounting", "author": "T. S. Grewal", "category": "BCom", "condition": "Good", "price": 150, "sold": true, "image": "" },
+  { "title": "Computer Networks", "author": "Andrew Tanenbaum", "category": "BCA", "condition": "Acceptable", "price": 180, "sold": false, "image": "" },
+  { "title": "Software Engineering", "author": "Roger Pressman", "category": "BCA", "condition": "Good", "price": 220, "sold": false, "image": "" },
+  { "title": "Database System Concepts", "author": "Silberschatz", "category": "BCA", "condition": "Like new", "price": 350, "sold": false, "image": "" }
+]
