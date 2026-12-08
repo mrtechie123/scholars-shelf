@@ -4,57 +4,74 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scholars’ Shelf – pre-owned college books</title>
-<meta name="description" content="Pre-owned college books at fair prices. Browse, enquire on WhatsApp, or sell your own books.">
+<meta name="description" content="Pre-owned college books at fair prices. Browse the collection, read reviews, or sell your own books.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<header class="nav"><div class="in">
-  <a class="brand" href="#top" data-biz>Gautham Enterprise</a>
-  <nav aria-label="Main"><a href="#books">Books</a><a href="#how">How it works</a><a href="#sell">Sell</a><a href="#join">Join</a></nav>
-  <a class="btn wa" data-wa href="#">WhatsApp us</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav"><div class="in">
+  <a class="brand" href="#/home" data-biz>Scholars’ Shelf</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
+  <nav id="links" aria-label="Main">
+    <a href="#/home" data-nav="home">Home</a><a href="#/books" data-nav="books">Books</a><a href="#/sell" data-nav="sell">Sell your books</a><a href="#/join" data-nav="join">Join</a>
+    <a class="btn wa sm" data-wa href="#">WhatsApp</a>
+  </nav>
 </div></header>
 
-<main id="top">
-<section class="hero"><div class="in">
-  <div class="copy">
-    <h1>Good books deserve a second reader.</h1>
-    <p data-tagline>Pre-owned college books, priced fairly and passed on.</p>
-    <div class="row"><a class="btn" href="#books">Browse books</a><a class="btn ghost" href="#sell">Sell your books</a></div>
+<main id="main">
+<section class="view" data-view="home">
+  <div class="hero"><div class="in">
+    <div class="copy">
+      <h1 tabindex="-1">Good books deserve a second reader.</h1>
+      <p data-tagline>Pre-owned college books, priced fairly and passed on.</p>
+      <div class="row"><a class="btn gold" href="#/books">Browse the collection</a><a class="btn ghost" href="#/sell">Sell your books</a></div>
+    </div>
+    <div class="shelf" id="shelf" aria-hidden="true"></div>
+  </div></div>
+  <div class="in">
+    <div class="stats rv"><div><b id="nAvail">0</b><span>books available</span></div><div><b id="nSold">0</b><span>sold so far</span></div><div><b id="nCats">0</b><span>categories</span></div></div>
+    <h2 class="rv">New on the shelf</h2>
+    <div class="grid" id="featured"></div>
+    <p class="more rv"><a class="link" href="#/books">See the full collection →</a></p>
   </div>
-  <div class="shelf" id="shelf" aria-hidden="true"></div>
-</div></section>
+  <div class="band"><div class="in">
+    <h2 class="rv">How it works</h2>
+    <ol class="steps">
+      <li class="rv"><b>Hand over your books</b><span>Give us the books you no longer need. We check the condition and agree a price with you.</span></li>
+      <li class="rv" style="--d:1"><b>We list and sell them</b><span>Your books are listed here. Buyers enquire on WhatsApp and we arrange the sale.</span></li>
+      <li class="rv" style="--d:2"><b>You get your share</b><span>When a book sells, you receive <i data-share>50</i>% of its price.</span></li>
+    </ol>
+  </div></div>
+</section>
 
-<section class="band" id="how"><div class="in">
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li><b>Hand over your books</b><span>Give us the books you no longer need. We check the condition and agree a price with you.</span></li>
-    <li><b>We list and sell them</b><span>Your books go on this site. Buyers enquire on WhatsApp and we arrange the sale.</span></li>
-    <li><b>You get your share</b><span>When a book sells, you receive <i data-share>50</i>% of its price.</span></li>
-  </ol>
-</div></section>
-
-<section class="in" id="books">
-  <h2>On the shelf now</h2>
-  <div class="stats"><div><b id="nAvail">0</b><span>books available</span></div><div><b id="nSold">0</b><span>sold so far</span></div></div>
+<section class="view" data-view="books" hidden><div class="in">
+  <h1 tabindex="-1">The collection</h1>
+  <p class="muted lead">Every title is a single copy, graded by condition. Select a book to read about it.</p>
   <div class="bar"><input type="search" id="q" placeholder="Search by title or author" aria-label="Search books">
     <select id="sort" aria-label="Sort books"><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
   <div class="chips" id="chips"></div>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" hidden>No books match your search. Try a different word or category.</p>
-</section>
+</div></section>
 
-<section class="band" id="sell"><div class="in split">
-  <div><h2>Sell your books with us</h2>
-    <p>Clear your shelf and earn from it. You pay nothing to list. When your book sells, you get <b><span data-share>50</span>%</b> of the price.</p>
-    <p class="muted">Textbooks for the current syllabus and good-condition novels sell fastest.</p></div>
+<section class="view" data-view="book" hidden><div class="in" id="bookBox"></div></section>
+
+<section class="view" data-view="sell" hidden><div class="in narrow">
+  <h1 tabindex="-1">Sell your books with us</h1>
+  <p class="lead">Clear your shelf and earn from it. Listing is free, and when your book sells you receive <b><span data-share>50</span>%</b> of the price.</p>
+  <ul class="ticks">
+    <li>Textbooks for the current syllabus sell fastest.</li>
+    <li>Good-condition novels and reference books are welcome.</li>
+    <li>We agree the price with you before listing, so there are no surprises.</li>
+  </ul>
   <a class="btn wa" data-wa data-msg="Hi, I would like to sell some books." href="#">Message us on WhatsApp</a>
 </div></section>
 
-<section class="in" id="join">
-  <h2>Join our list</h2>
-  <p class="muted">Tell us what you study and we will message you on WhatsApp when matching books arrive.</p>
+<section class="view" data-view="join" hidden><div class="in narrow">
+  <h1 tabindex="-1">Join our list</h1>
+  <p class="lead muted">Tell us what you study and we will message you on WhatsApp when matching books arrive.</p>
   <form id="joinForm" class="form">
     <input name="who" placeholder="Your name" required autocomplete="name">
     <input name="phone" type="tel" placeholder="Your WhatsApp number" required autocomplete="tel">
@@ -63,13 +80,13 @@
     <label class="agree"><input type="checkbox" name="agree" required> I agree you may use my number only to message me about books.</label>
     <button class="btn" type="submit">Sign up on WhatsApp</button>
   </form>
-</section>
+</div></section>
 </main>
 
-<footer><div class="in">
-  <b data-biz>Gautham Enterprise</b>
-  <span>Books are second-hand, graded Like new, Good or Acceptable. Each title is a single copy.</span>
-  <span>&copy; <span id="yr"></span> <span data-biz>Gautham Enterprise</span></span>
+<footer><div class="in foot">
+  <div><b data-biz>Scholars’ Shelf</b><span>Pre-owned college books, graded by condition.</span></div>
+  <div><a href="#/books">Books</a><a href="#/sell">Sell your books</a><a href="#/join">Join</a></div>
+  <div><span>&copy; <span id="yr"></span> <span data-biz>Scholars’ Shelf</span></span><span>Each title is a single copy.</span></div>
 </div></footer>
 <script src="js/app.js"></script>
 </body>

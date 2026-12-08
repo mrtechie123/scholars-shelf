@@ -1,9 +1,18 @@
 [
-  { "title": "The God of Small Things", "author": "Arundhati Roy", "category": "Novels", "condition": "Good", "price": 120, "sold": false, "image": "" },
-  { "title": "Wings of Fire", "author": "A. P. J. Abdul Kalam", "category": "Novels", "condition": "Like new", "price": 99, "sold": false, "image": "" },
-  { "title": "Business Statistics", "author": "S. P. Gupta", "category": "BCom", "condition": "Good", "price": 130, "sold": false, "image": "" },
-  { "title": "Financial Accounting", "author": "T. S. Grewal", "category": "BCom", "condition": "Good", "price": 150, "sold": true, "image": "" },
-  { "title": "Computer Networks", "author": "Andrew Tanenbaum", "category": "BCA", "condition": "Acceptable", "price": 180, "sold": false, "image": "" },
-  { "title": "Software Engineering", "author": "Roger Pressman", "category": "BCA", "condition": "Good", "price": 220, "sold": false, "image": "" },
-  { "title": "Database System Concepts", "author": "Silberschatz", "category": "BCA", "condition": "Like new", "price": 350, "sold": false, "image": "" }
+  { "id": "god-of-small-things", "title": "The God of Small Things", "author": "Arundhati Roy", "category": "Novels", "condition": "Good", "price": 120, "sold": false, "image": "",
+    "description": "Arundhati Roy’s Booker Prize-winning novel is set in Kerala and follows the twins Estha and Rahel as a family’s secrets unfold over one tragic season.",
+    "reviews": [ { "name": "Sample reviewer", "rating": 5, "text": "Replace this with a real review. Delete the sample reviews before you go live.", "date": "2026-12" } ] },
+  { "id": "wings-of-fire", "title": "Wings of Fire", "author": "A. P. J. Abdul Kalam", "category": "Novels", "condition": "Like new", "price": 99, "sold": false, "image": "",
+    "description": "The autobiography of A. P. J. Abdul Kalam, written with Arun Tiwari. It traces his path from Rameswaram to India’s space and missile programmes.", "reviews": [] },
+  { "id": "business-statistics", "title": "Business Statistics", "author": "S. P. Gupta", "category": "BCom", "condition": "Good", "price": 130, "sold": false, "image": "",
+    "description": "A commerce-course staple covering data analysis, probability, sampling and hypothesis testing with worked examples.", "reviews": [] },
+  { "id": "financial-accounting", "title": "Financial Accounting", "author": "T. S. Grewal", "category": "BCom", "condition": "Good", "price": 150, "sold": true, "image": "",
+    "description": "A standard accounting textbook covering journal entries, ledgers, the trial balance and final accounts.", "reviews": [] },
+  { "id": "computer-networks", "title": "Computer Networks", "author": "Andrew Tanenbaum", "category": "BCA", "condition": "Acceptable", "price": 180, "sold": false, "image": "",
+    "description": "A widely used networking text that explains layered architecture, protocols and how the internet fits together.", "reviews": [] },
+  { "id": "software-engineering", "title": "Software Engineering", "author": "Roger Pressman", "category": "BCA", "condition": "Good", "price": 220, "sold": false, "image": "",
+    "description": "Covers process models, requirements, design, testing and metrics. It matches the core topics of most BCA software engineering courses.",
+    "reviews": [ { "name": "Sample reviewer", "rating": 4, "text": "Replace this with a real review. Delete the sample reviews before you go live.", "date": "2026-12" } ] },
+  { "id": "database-system-concepts", "title": "Database System Concepts", "author": "Silberschatz", "category": "BCA", "condition": "Like new", "price": 350, "sold": false, "image": "",
+    "description": "A thorough introduction to the relational model, SQL, normalisation and transactions, used in many computer science courses.", "reviews": [] }
 ]
