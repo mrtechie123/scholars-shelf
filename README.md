@@ -24,10 +24,6 @@ Home, Books (the collection), a detail page for each book (description, rating, 
 - Visitors send reviews to your WhatsApp from the book page. Check them, then add the good ones to `books.json`.
 - **The two reviews in the sample data are placeholders. Delete them before going live.**
 
-## Put it on GitHub Pages
-1. Upload everything inside this folder to a new public repository (so `index.html` is at the top level).
-2. Settings, then Pages, then Deploy from a branch, `main`, `/ (root)`, Save.
-
 ## Preview on your computer
 Opening `index.html` directly will not load the JSON files. Run `python -m http.server` in this folder and open `http://localhost:8000`.
 
