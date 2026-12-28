@@ -3,7 +3,11 @@
   const money = (n) => "₹" + Number(n).toLocaleString("en-IN");
   const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const get = (p, d) => fetch(p).then((r) => r.json()).catch(() => d);
-  const [cfg0, books0, faq] = await Promise.all([get("data/config.json", {}), get("data/books.json", []), get("data/faq.json", [])]);
+  const [cfg0, faq] = await Promise.all([get("data/config.json", {}), get("data/faq.json", [])]);
+  // Same rule as the website: use the backend if it answers within 8 seconds, otherwise books.json.
+  let books0 = null;
+  if (cfg0.apiUrl) books0 = await Promise.race([get(cfg0.apiUrl.replace(/\/+$/, "") + "/api/books/", null), new Promise((r) => setTimeout(() => r(null), 8000))]);
+  if (!Array.isArray(books0)) books0 = await get("data/books.json", []);
   if (!faq.length) return;
   const cfg = Object.assign({ businessName: "Scholars’ Shelf", whatsapp: "", sellerSharePercent: 50 }, cfg0);
   const books = books0.map((b) => Object.assign({ id: b.id || slug(b.title) }, b));
